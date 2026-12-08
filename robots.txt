@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://procoolllp.github.io/BestBurgers/sitemap.xml
